@@ -2,10 +2,10 @@
 using namespace std;
 
 int main() {
-    int a  =  20; b = 30;
+    int a  =  20, b = 30;
     float c = 4, output;
 
     output = float(a - b/c);
-    cout << "output:" << output << \n;
+    cout << "output: " << output << "\n";
     return 0;
 }
